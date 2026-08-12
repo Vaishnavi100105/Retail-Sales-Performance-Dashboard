@@ -41,6 +41,14 @@ The dashboard includes interactive filters for:
 - DAX
 - Data Visualization
 
+## Key Insights
+
+- West region generated the highest sales among the four regions.
+- Technology was the largest sales category.
+- Consumer segment generated the highest profit.
+- Sales increased significantly toward 2026.
+- The dashboard highlights the top-performing products by sales.
+
 ## Dashboard Preview
 
 ![Retail Sales Performance Dashboard](screenshots/dashboard.png)
